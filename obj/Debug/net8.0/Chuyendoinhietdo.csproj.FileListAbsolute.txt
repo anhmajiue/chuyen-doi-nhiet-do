@@ -1,0 +1,14 @@
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\bin\Debug\net8.0\Chuyendoinhietdo.exe
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\bin\Debug\net8.0\Chuyendoinhietdo.deps.json
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\bin\Debug\net8.0\Chuyendoinhietdo.runtimeconfig.json
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\bin\Debug\net8.0\Chuyendoinhietdo.dll
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\bin\Debug\net8.0\Chuyendoinhietdo.pdb
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.AssemblyInfoInputs.cache
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.AssemblyInfo.cs
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.csproj.CoreCompileInputs.cache
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.dll
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\refint\Chuyendoinhietdo.dll
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.pdb
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\Chuyendoinhietdo.genruntimeconfig.cache
+D:\Test\Chuyendoinhietdo\Chuyendoinhietdo\obj\Debug\net8.0\ref\Chuyendoinhietdo.dll
